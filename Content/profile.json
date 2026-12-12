@@ -4,7 +4,7 @@
   "Currently": "Computer Engineering Student",
   "Headshot": "Student-Portrait.jpg",
   "Thumbnail": "student-logo.jpg",
-  "AboutText": "My name is Jake Graham; I am a dedicated and hard-working Computer Engineering student at Seattle Pacific University. \n\n\nThis portfolio was modified from a template made by Dennis Vickers at https://github.com/DennisVickers/SPU_ECS_Template"
+  "AboutText": "My name is Jake Graham; I am a dedicated and hard-working Computer Engineering student at Seattle Pacific University. This portfolio was modified from a template made by Dennis Vickers at https://github.com/DennisVickers/SPU_ECS_Template"
 },
 "Contact": {
   "EMail": "grahamj8@spu.edu",
@@ -31,7 +31,7 @@
     "Title": "GPU exploration",
     "Desc": "The goal of the project was twofold: to figure out how to run code on a GPU, and then make an API that would allow developers to make the call of whether or not the GPU was worth using for any use that may come to mind in the future. I was able to complete that by using a language called SYCL, which can target many types of processing units, such as GPUs, CPUs, neural networks, etc. Once the two goals of my project were complete, I was asked to incorporate the API I had written into the device backend for one of their products, and have the GPU run a spectral analysis algorithm and display the results.",
     "GitHubRepo": "",
-    "MainImage": "",
+    "MainImage": "Media (23).jpg",
     "DetailImages": []
   },
   "Project2": {
