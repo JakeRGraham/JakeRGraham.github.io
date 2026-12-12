@@ -30,23 +30,23 @@
 "Project1": {
     "Title": "GPU exploration",
     "Desc": "The goal of the project was twofold: to figure out how to run code on a GPU, and then make an API that would allow developers to make the call of whether or not the GPU was worth using for any use that may come to mind in the future. I was able to complete that by using a language called SYCL, which can target many types of processing units, such as GPUs, CPUs, neural networks, etc. Once the two goals of my project were complete, I was asked to incorporate the API I had written into the device backend for one of their products, and have the GPU run a spectral analysis algorithm and display the results.",
-    "GitHubRepo": "https://github.com/JakeRGraham?tab=repositories",
+    "GitHubRepo": "",
     "MainImage": "",
     "DetailImages": []
   },
   "Project2": {
-    "Title": "10 kHz Sallen-Key Filter",
-    "Desc": "A project I completed in my Circuits II class was to design a 10kHz Bandpass Sallen-Key filter whose output was put into a Peak Detector and Comparator,\nso that a signal was output from the comparator only when a 10kHz signal was put into the filter. I designed a 4-stage filter with a Quality factor of 4 for each stage for a maximum amount of attenuation,\nand I used a voltage divider at the input of the circuit to reduce the filter's gain by a factor of 1000V/V. Below are pictures of the filter, the filter schematic, and a Frequency-Response Analysis Bode Plot of the filter.",
-    "GitHubRepo": "https://github.com/JakeRGraham?tab=repositories",
-    "MainImage": "Filter-Schematic.png",
-    "DetailImages": ["Filter.jpg","Filter-FRA.jpg","Peak-and-Comparator.jpg"]
+    "Title": "AUBREY 62426 Smart Baby-Changing Station",
+    "Desc": "As stated, the AUBREY 62426 is a smart baby-changing station. The user will lay their baby on the pad and strap them in, and the station will automatically read the baby's temperature, heart rate, and weight, and store the data for later analysis. My team is a 5-person team, and my role is the team's Computer Engineer, and my part is to write the backend code for the device, which will include a system to receive data over UART, store biometric data, generate graphs of the data over time, and display all of this to the user graphically, using a touchscreen. All of this will be done on a Raspberry Pi running Buildroot Linux.\n\n the image to the left is an initial test of the Pi's threading capability; the Pi has 4 CPU cores, and the output shows that four threads are running simultaneously.",
+    "GitHubRepo": "",
+    "MainImage": "Media (22).jpg",
+    "DetailImages": []
   },
   "Project3": {
-    "Title": "",
-    "Desc": "",
+    "Title": "10 kHz Sallen-Key Filter",
+    "Desc": "A project I completed in my Circuits II class was to design a 10kHz Bandpass Sallen-Key filter whose output was put into a Peak Detector and Comparator,\nso that a signal was output from the comparator only when a 10kHz signal was put into the filter. I designed a 4-stage filter with a Quality factor of 4 for each stage for a maximum amount of attenuation,\nand I used a voltage divider at the input of the circuit to reduce the filter's gain by a factor of 1000V/V. Below are pictures of the filter, the filter schematic, and a Frequency-Response Analysis Bode Plot of the filter.",
     "GitHubRepo": "",
-    "MainImage": "",
-    "DetailImages": []
+    "MainImage": "Filter-Schematic.png",
+    "DetailImages": ["Filter.jpg","Filter-FRA.jpg","Peak-and-Comparator.jpg"]
   },
   "Project4": {
     "Title": "",
