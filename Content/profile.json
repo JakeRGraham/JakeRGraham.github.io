@@ -4,11 +4,11 @@
   "Currently": "Computer Engineering Student",
   "Headshot": "Student-Portrait.jpg",
   "Thumbnail": "student-logo.jpg",
-  "AboutText": "My name is Jake Graham; I am a dedicated and hard-working Computer Engineering student at Seattle Pacific University. I have been encouraged throughout my life to pursue engineering, and I intend to become an Embedded Engineer after gaining some experience in the field during my recent internship."
+  "AboutText": "My name is Jake Graham; I am a dedicated and hard-working Computer Engineering student at Seattle Pacific University. I have been encouraged throughout my life to pursue engineering, and I intend to become an Embedded Engineer after gaining some experience in the field during my recent internship.<br /><br /><br /><br /><br />*This portfolio was modified from a template made by Dennis Vickers at https://github.com/DennisVickers/SPU_ECS_Template"
 },
 "Contact": {
   "EMail": "grahamj8@spu.edu",
-  "Phone": "(425) 209-5332<br /><br /><br /><br /><br />This portfolio was modified from a template made by Dennis Vickers at https://github.com/DennisVickers/SPU_ECS_Template",
+  "Phone": "(425) 209-5332",
   "Portfolio": "https://jakergraham.github.io/",
   "LinkedIn": "https://www.linkedin.com/in/jake-graham03/",
   "GitHub": "https://github.com/JakeRGraham"
